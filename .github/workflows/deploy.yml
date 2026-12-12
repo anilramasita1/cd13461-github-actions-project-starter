@@ -186,8 +186,9 @@ jobs:
           BODY="URL: $URL"
 
           gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
             --title "$TITLE" \
             --body "$BODY"
-
+            
           echo "Deployment status: $STATUS"
           echo "Website URL: $URL"
